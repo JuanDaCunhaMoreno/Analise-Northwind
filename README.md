@@ -7,7 +7,7 @@ Este projeto consiste em uma análise de dados de ponta a ponta de um conjunto d
 ---
 
 ### 📸 Prévia do Dashboard
-![Prévia do Dashboard](FotoLinkedin.png)
+![Prévia do Dashboard](Image.png)
 
 ---
 
@@ -28,7 +28,7 @@ O projeto foi estruturado em três fases principais, simulando um ambiente de tr
 * **Script:** `preparacao_dados.py`
 * Carregamento dos dados brutos a partir de múltiplos arquivos CSV.
 * Limpeza de dados, tratamento de valores nulos e conversão de tipos (ex: datas).
-* **Engenharia de Features:** Criação de novas colunas com métricas de negócio que não existiam nos dados originais (ex: Receita, Custo, Lucro, Tempo de Entrega, K/D Ratio).
+* **Engenharia de Features:** Criação de novas colunas com métricas de negócio que não existiam nos dados originais (ex: Receita, Custo, Lucro).
 * Carregamento dos DataFrames limpos e enriquecidos em um banco de dados SQLite, criando uma fonte de dados única e confiável.
 
 ### Fase 2: Análise e Extração de Insights (SQL)
